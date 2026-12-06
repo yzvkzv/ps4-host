@@ -1,0 +1,158 @@
+/* PS4 HEN Host - dark PlayStation-style theme
+   Ganti file includes/style.css dengan file ini.
+   File exploit (index.html, src/*.js) tidak diubah. */
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: "Segoe UI", system-ui, -apple-system, Arial, sans-serif;
+  color: #e8ecf4;
+  background: radial-gradient(1200px 600px at 50% -10%, #1b2a4a 0%, #0b1120 55%, #070a13 100%);
+  padding: 24px 16px 48px;
+}
+
+h1 {
+  text-align: center;
+  font-size: clamp(26px, 6vw, 40px);
+  letter-spacing: 1px;
+  margin: 8px 0 4px;
+  color: #eaf2ff;
+  text-shadow: 0 0 24px rgba(47, 123, 255, 0.65);
+}
+
+h3#UA {
+  text-align: center;
+  color: #9aa8c0;
+  font-weight: 500;
+  margin: 0 0 18px;
+  font-size: 15px;
+}
+
+hr {
+  border: none;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, #2f7bff, transparent);
+  max-width: 560px;
+  margin: 0 auto 22px;
+}
+
+.btn-container {
+  max-width: 560px;
+  margin: 0 auto 22px;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 18px;
+  padding: 22px;
+  text-align: center;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.45);
+}
+
+#kernel-options {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  margin-bottom: 18px;
+}
+
+#kernel-options input[type="radio"] { display: none; }
+
+#kernel-options label {
+  padding: 10px 22px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  color: #c6d2e8;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.2s ease;
+}
+
+#kernel-options input[type="radio"]:checked + label {
+  background: #2f7bff;
+  border-color: #2f7bff;
+  color: #fff;
+  box-shadow: 0 0 18px rgba(47, 123, 255, 0.55);
+}
+
+#jeilbrek {
+  display: block;
+  width: 100%;
+  padding: 15px;
+  font-size: 19px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  color: #fff;
+  background: linear-gradient(135deg, #0070d1, #00a8ff);
+  border: none;
+  border-radius: 14px;
+  cursor: pointer;
+  box-shadow: 0 8px 24px rgba(0, 140, 255, 0.45);
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+#jeilbrek:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 30px rgba(0, 140, 255, 0.6);
+}
+
+#jeilbrek:active { transform: translateY(0); }
+
+.autoJb {
+  margin-top: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  color: #9aa8c0;
+  font-size: 14px;
+}
+
+.autoJb input {
+  accent-color: #2f7bff;
+  width: 17px;
+  height: 17px;
+  cursor: pointer;
+}
+
+.main-layout {
+  max-width: 860px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 18px;
+}
+
+.media-box img {
+  max-width: 100%;
+  width: 320px;
+  border-radius: 16px;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.5);
+  display: block;
+}
+
+pre#console {
+  width: 100%;
+  max-width: 860px;
+  background: #0b0f17;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 14px;
+  padding: 16px 18px;
+  font-family: "Cascadia Code", Consolas, monospace;
+  font-size: 13.5px;
+  line-height: 1.6;
+  color: #5df2a6;
+  white-space: pre-wrap;
+  word-break: break-word;
+  max-height: 320px;
+  overflow-y: auto;
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.4);
+  margin: 0;
+}
+
+@media (max-width: 480px) {
+  .btn-container { padding: 16px; }
+  #jeilbrek { font-size: 17px; }
+}
